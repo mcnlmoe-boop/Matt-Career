@@ -158,3 +158,18 @@ Consulting also means billable-hour targets — a different pressure than corpor
 | **Cost engineering / teardown** | **Munro & Associates** (MI), **aPriori**, should-cost staffing firms | Should-cost for electromechanical modules — pairs with the sourcing track | [Certain] related postings: electrical cost estimator $200–210K (Auburn Hills, MI, onsite); electronics SME $160–200K (onsite) |
 | **Power / utility engineering firms** | Sargent & Lundy (Chicago), Burns & McDonnell, Black & Veatch, POWER Engineers | Nuclear (Quad Cities) + protective-relay background | Weaker fit — they design plants/substations, not devices |
 | **Independent (own LLC)** | Small OEMs, PE portfolio companies, distributors | Design reviews, supplier qualification, training (your curriculum) | Bridge/supplement; not a $166K replacement on day one |
+
+---
+
+## Active postings worth tracking (Dec 3, 2026)
+
+| Posting | Location / work model | Pay (posted) | Fit |
+|---|---|---|---|
+| **Eaton — Product Manager, NEMA/DP Control** (definite-purpose contactors) | Menomonee Falls, WI · hybrid | not seen | Exact product match (HVAC DP contactors); commercial PM |
+| **Eaton — Senior Product Manager, Motor Control & Protection** | Menomonee Falls, WI · hybrid | not seen | Asks 8+ yrs in contactors/starters/motor protection — exact domain |
+| **Eaton — Product Manager, Contactors** | Menomonee Falls, WI · hybrid 3 days on-site / 2 remote | not seen | Strong domain; 3 days on-site ≈ 2h20 each way — not commutable as posted |
+| **ABB — Technical Product Manager, ANSI MV Switchgear** | Cary, NC | $128.0K–$175.7K | Same R&D-side TPM role family as the earlier ABB posting; relocation |
+| **ABB — Critical Power Data Center Solution Architect Lead** | Lilburn, GA | $142.5K–$228K | Pay clears floor; data-center gap; relocation |
+| **TE — Product Manager IV** | Fairview, NC | $141K–$211.6K | [Guessing] may be the same relay org as the Mid Range Relay PM — check whether that role is also Fairview |
+| **G&W Electric — Technical Product Manager(s)** (seen referenced under a PM posting) | Bolingbrook, IL (~1h40) | not seen | R&D-side TPM structure within driving range; utility switchgear/reclosers |
+| **Rockwell — Business Manager, Motor Control & Protection** | Milwaukee, WI · on-site | not seen | Domain match; on-site rules it out |
